@@ -1,0 +1,17 @@
+<h1>Input Buku Tamu</h1>
+<form method="POST" action="proses.php?aksi=insert">
+    <div class="mb-3">
+        <label for="nama" class="form-label">Nama</label>
+        <input type="text" class="form-control" id="nama" name="nama">
+    </div>
+    <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" class="form-control" id="email" name="email">
+    </div>
+    <div class="mb-3">
+        <label for="komentar" class="form-label">Komentar</label>
+        <textarea class="form-control" id="komentar" name="komentar"></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Submit</button>
+    <a href="index.php?page=bukutamu" class="btn btn-secondary">Kembali</a>
+</form>
